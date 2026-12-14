@@ -1,21 +1,19 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Treinamento HECC</title>
-<meta property="og:title" content="Treinamento — Centro de Estudos HECC">
-<meta property="og:description" content="Assista ao vídeo e registre sua participação.">
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>AVA HECC</title>
+<meta property="og:title" content="AVA HECC - Treinamento">
+<meta property="og:description" content="Clique para assistir e responder.">
 <meta property="og:image" content="https://avahecc-cea.github.io/capa.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
-<style>html,body,iframe{margin:0;height:100%;width:100%;border:0}</style>
-</head><body>
-<iframe id="app" allow="fullscreen" allowfullscreen></iframe>
 <script>
-const URL_APP='https://script.google.com/macros/s/AKfycbwkznsd2_JophPKEMtDNAlOkqLjAI-mfr-nGry-Icxw3uj8ZdYd9Wg_VRDbcOAOChWJ/exec';
-const c=new URLSearchParams(location.search).get('c')||'';
-document.getElementById('app').src=URL_APP+'?t='+encodeURIComponent(c);
+  const URL_APP = 'https://script.google.com/macros/s/AKfycbwkznsd2_JophPKEMtDNAlOkqLjAI-mfr-nGry-Icxw3uj8ZdYd9Wg_VRDbcOAOChWJ/exec';
+  location.replace(URL_APP + location.search);
 </script>
+</head>
+<body>
+  <p>Redirecionando... <a id="l" href="#">Clique aqui</a> se não abrir.</p>
+  <script>document.getElementById('l').href = URL_APP + location.search;</script>
 </body>
 </html>
